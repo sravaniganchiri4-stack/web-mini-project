@@ -1,0 +1,354 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Vibes | College Fest</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0719;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #160f2b;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #c084fc;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d8a4ff;
+}
+
+/* HERO */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background:
+    linear-gradient(rgba(11,7,25,.75),rgba(11,7,25,.9)),
+    url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero span {
+    color: #d8a4ff;
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 20px 0;
+    background: linear-gradient(90deg,#c084fc,#f0abfc,#818cf8);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: linear-gradient(90deg,#9333ea,#6366f1);
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #9333ea;
+}
+
+/* COMMON SECTIONS */
+section {
+    padding: 75px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #c084fc;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    color: #c9c4d5;
+    line-height: 1.9;
+}
+
+/* EVENTS */
+.events {
+    background: #130d25;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #211637;
+    border: 1px solid #49336a;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #c084fc;
+    box-shadow: 0 10px 30px #5b21b655;
+}
+
+.card .emoji {
+    font-size: 45px;
+}
+
+.card h3 {
+    margin: 18px 0 10px;
+    color: #d8a4ff;
+}
+
+.card p {
+    color: #c9c4d5;
+    line-height: 1.6;
+}
+
+/* SCHEDULE */
+.schedule {
+    text-align: center;
+}
+
+.schedule-box {
+    max-width: 650px;
+    margin: auto;
+    background: #211637;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border-left: 4px solid #c084fc;
+    text-align: left;
+}
+
+.schedule-box h3 {
+    color: #d8a4ff;
+    margin-bottom: 8px;
+}
+
+/* REGISTER */
+.register {
+    background: linear-gradient(120deg,#32105b,#17113b);
+    text-align: center;
+}
+
+.register p {
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #080512;
+    color: #aaa;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">✦ CAMPUS VIBES</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <span>WELCOME TO THE BIGGEST COLLEGE FEST</span>
+    <h1>UNLEASH YOUR TALENT</h1>
+    <p>One Campus. Many Talents. Endless Memories.</p>
+    <a href="#events" class="btn">EXPLORE EVENTS →</a>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="heading">ABOUT <span>OUR FEST</span></h2>
+    <p class="about">
+        Campus Vibes is a celebration of creativity, innovation
+        and talent. Join us for an unforgettable experience filled
+        with exciting competitions, cultural performances,
+        technical challenges and amazing memories.
+    </p>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+    <h2 class="heading">EXPLORE <span>EVENTS</span></h2>
+
+    <div class="event-container">
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Tech Fest</h3>
+            <p>Show your coding skills, innovation
+            and technical knowledge.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎤</div>
+            <h3>Cultural Fest</h3>
+            <p>Dance, music, singing and
+            amazing stage performances.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🏆</div>
+            <h3>Sports Meet</h3>
+            <p>Participate in exciting games
+            and showcase your sports spirit.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎨</div>
+            <h3>Art Competition</h3>
+            <p>Express your imagination
+            through creativity and art.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📸</div>
+            <h3>Photography</h3>
+            <p>Capture beautiful moments
+            and tell stories through photos.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧠</div>
+            <h3>Quiz Challenge</h3>
+            <p>Test your knowledge and
+            challenge your intelligence.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="schedule" id="schedule">
+    <h2 class="heading">EVENT <span>SCHEDULE</span></h2>
+
+    <div class="schedule-box">
+        <h3>Day 01 – Technical Events</h3>
+        <p>10:00 AM – Coding & Project Expo</p>
+    </div>
+
+    <div class="schedule-box">
+        <h3>Day 02 – Cultural Events</h3>
+        <p>11:00 AM – Dance & Music Competitions</p>
+    </div>
+
+    <div class="schedule-box">
+        <h3>Day 03 – Sports & Awards</h3>
+        <p>09:00 AM – Sports & Prize Distribution</p>
+    </div>
+</section>
+
+<!-- REGISTER -->
+<section class="register" id="register">
+    <h2 class="heading">BE A PART OF <span>THE MAGIC!</span></h2>
+    <p>Bring your talent. Make new memories. Enjoy the fest!</p>
+    <a href="mailto:events@example.com" class="btn">
+        CONTACT FOR REGISTRATION
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Campus Vibes | College Event Management</p>
+    <p>Designed with Creativity & Passion ✨</p>
+</footer>
+
+</body>
+</html>
